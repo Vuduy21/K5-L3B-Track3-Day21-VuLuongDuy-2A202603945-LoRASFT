@@ -4,7 +4,7 @@ Tên nhóm: Vũ Lương Duy (bài cá nhân) · Lớp: L3B · Repo: K5-L3B-Track
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Vũ Lương Duy (trưởng nhóm) | 2A202603945 | Làm toàn bộ bài | chưa |
+| 1 | Vũ Lương Duy (trưởng nhóm) | 2A202603945 | Làm toàn bộ bài | rồi |
 
 # Cá nhân
 
